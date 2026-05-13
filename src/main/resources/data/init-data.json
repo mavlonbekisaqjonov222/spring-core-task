@@ -1,0 +1,65 @@
+{
+  "trainees": [
+    {
+      "userId": 1,
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "username": "Alice.Johnson",
+      "password": "pass123456",
+      "active": true,
+      "dateOfBirth": "1995-08-10",
+      "address": "789 Pine Rd"
+    },
+    {
+      "userId": 2,
+      "firstName": "Bob",
+      "lastName": "Williams",
+      "username": "Bob.Williams",
+      "password": "pass654321",
+      "active": true,
+      "dateOfBirth": "1998-02-25",
+      "address": "321 Elm St"
+    }
+  ],
+  "trainers": [
+    {
+      "userId": 100,
+      "firstName": "Carol",
+      "lastName": "Davis",
+      "username": "Carol.Davis",
+      "password": "trainerPass1",
+      "active": true,
+      "specialization": "Cardio"
+    },
+    {
+      "userId": 101,
+      "firstName": "Dan",
+      "lastName": "Miller",
+      "username": "Dan.Miller",
+      "password": "trainerPass2",
+      "active": true,
+      "specialization": "Strength"
+    }
+  ],
+  "trainings": [
+    {
+      "trainingId": 500,
+      "traineeId": 1,
+      "trainerId": 100,
+      "trainingName": "Cardio Blast",
+      "trainingType": "Cardio",
+      "trainingDate": "2026-05-01",
+      "trainingDuration": 45
+    },
+    {
+      "trainingId": 501,
+      "traineeId": 2,
+      "trainerId": 101,
+      "trainingName": "Power Lift",
+      "trainingType": "Strength",
+      "trainingDate": "2026-05-03",
+      "trainingDuration": 60
+    }
+  ]
+}
+

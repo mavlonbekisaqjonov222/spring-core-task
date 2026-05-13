@@ -1,0 +1,51 @@
+2026-05-13 17:05:28 [main] INFO  com.epam.crm.Main - Starting Gym CRM application...
+2026-05-13 17:05:28 [main] INFO  com.epam.crm.facade.GymFacade - GymFacade initialized
+2026-05-13 17:05:28 [main] INFO  c.e.crm.storage.StorageInitializer - Initializing storage from file: src/main/resources/data/init-data.json
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded trainee: Alice.Johnson
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded trainee: Bob.Williams
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded trainer: Carol.Davis
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded trainer: Dan.Miller
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded training: Cardio Blast
+2026-05-13 17:05:29 [main] DEBUG c.e.crm.storage.StorageInitializer - Loaded training: Power Lift
+2026-05-13 17:05:29 [main] INFO  c.e.crm.storage.StorageInitializer - Storage initialized: 2 trainees, 2 trainers, 2 trainings
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: createTrainee
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TraineeServiceImpl - Creating trainee: firstName=John, lastName=Smith
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TraineeDaoImpl - Retrieving all trainees, count=2
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated username: John.Smith
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated password of length 10
+2026-05-13 17:05:29 [main] INFO  c.epam.crm.dao.impl.TraineeDaoImpl - Saved trainee id=1000, username=John.Smith
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TraineeServiceImpl - Trainee created with id=1000, username=John.Smith
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - Created trainee: username=John.Smith, id=1000
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: createTrainee
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TraineeServiceImpl - Creating trainee: firstName=John, lastName=Smith
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TraineeDaoImpl - Retrieving all trainees, count=3
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated username: John.Smith1
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated password of length 10
+2026-05-13 17:05:29 [main] INFO  c.epam.crm.dao.impl.TraineeDaoImpl - Saved trainee id=1001, username=John.Smith1
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TraineeServiceImpl - Trainee created with id=1001, username=John.Smith1
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - Created trainee2 (duplicate): username=John.Smith1
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: createTrainer
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainerServiceImpl - Creating trainer: firstName=Jane, lastName=Doe
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TrainerDaoImpl - Retrieving all trainers, count=2
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated username: Jane.Doe
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.util.CredentialGenerator - Generated password of length 10
+2026-05-13 17:05:29 [main] INFO  c.epam.crm.dao.impl.TrainerDaoImpl - Saved trainer id=2000, username=Jane.Doe
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainerServiceImpl - Trainer created with id=2000, username=Jane.Doe
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - Created trainer: username=Jane.Doe, id=2000
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: createTraining
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainingServiceImpl - Creating training: name=Morning Yoga, type=Yoga
+2026-05-13 17:05:29 [main] INFO  c.epam.crm.dao.impl.TrainingDaoImpl - Saved training id=3000, name=Morning Yoga
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainingServiceImpl - Training created with id=3000
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - Created training: id=3000, name=Morning Yoga
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: getAllTrainees
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TraineeServiceImpl - Fetching all trainees
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TraineeDaoImpl - Retrieving all trainees, count=4
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - All trainees: 4
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: getAllTrainers
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainerServiceImpl - Fetching all trainers
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TrainerDaoImpl - Retrieving all trainers, count=3
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - All trainers: 3
+2026-05-13 17:05:29 [main] DEBUG com.epam.crm.facade.GymFacade - Facade: getAllTrainings
+2026-05-13 17:05:29 [main] INFO  c.e.c.s.impl.TrainingServiceImpl - Fetching all trainings
+2026-05-13 17:05:29 [main] DEBUG c.epam.crm.dao.impl.TrainingDaoImpl - Retrieving all trainings, count=3
+2026-05-13 17:05:29 [main] INFO  com.epam.crm.Main - All trainings: 3
